@@ -1,0 +1,8 @@
+﻿namespace FuelDelivery.Application.DTOs.Auth
+{
+    public class RefreshTokenRequest
+    {
+        public string RefreshToken { get; set; } = default!;
+        public string? DeviceId { get; set; }
+    }
+}
